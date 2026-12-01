@@ -338,3 +338,64 @@ footer p {
     margin-top: 8px;
 }
 
+/* Small screens */
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding-top: 20px;
+        align-items: flex-start;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .hero {
+        padding: 75px 20px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 55px 18px;
+    }
+
+    .section h2 {
+        font-size: 27px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .support-layout {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .support-layout > div {
+        width: 100%;
+    }
+
+    .form-box {
+        padding: 22px;
+    }
+}
+
