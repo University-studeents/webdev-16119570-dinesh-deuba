@@ -154,3 +154,46 @@ header {
     margin: auto;
 }
 
+/* Cards */
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e0eae3;
+    border-radius: 15px;
+    padding: 25px;
+    width: 330px;
+    box-shadow: 0 5px 18px #0000000a;
+}
+
+.card:hover {
+    box-shadow: 0 8px 25px #00000018;
+}
+
+.card-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #176b50;
+    margin-bottom: 12px;
+}
+
+.card p {
+    margin-bottom: 12px;
+}
+
+.card a {
+    color: #176b50;
+    font-weight: bold;
+    text-decoration: none;
+}
+
