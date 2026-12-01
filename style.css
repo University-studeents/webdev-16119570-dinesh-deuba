@@ -120,3 +120,37 @@ header {
     color: #176b50;
 }
 
+/* Sections */
+.section {
+    padding: 75px 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #145c45;
+    margin-bottom: 15px;
+}
+
+.section-intro {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #596b63;
+}
+
+.light-section {
+    background: #f1f8f3;
+    max-width: none;
+}
+
+.about {
+    text-align: center;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+}
+
