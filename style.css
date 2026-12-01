@@ -241,3 +241,45 @@ header {
     margin-top: 25px;
 }
 
+/* Family support */
+.support-layout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    max-width: 1050px;
+    margin: 35px auto 0;
+}
+
+.support-layout > div {
+    flex: 1;
+}
+
+.support-layout h3 {
+    color: #176b50;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.support-layout ul {
+    margin: 20px 0 25px 25px;
+}
+
+.support-layout li {
+    margin-bottom: 10px;
+}
+
+.support-picture {
+    background: #d7f1df;
+    padding: 65px 20px;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 80px;
+}
+
+.support-picture p {
+    font-size: 20px;
+    font-weight: bold;
+    color: #176b50;
+}
+
