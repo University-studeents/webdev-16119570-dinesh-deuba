@@ -283,3 +283,43 @@ header {
     color: #176b50;
 }
 
+/* Forms */
+.form-box {
+    background: white;
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 22px #00000012;
+}
+
+.form-box label {
+    display: block;
+    font-weight: bold;
+    margin: 15px 0 7px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #a8b9ae;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid #176b50;
+    outline-offset: 1px;
+}
+
+.form-box button {
+    margin-top: 20px;
+}
+
+#bookingMessage, #contactResult {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #176b50;
+}
+
