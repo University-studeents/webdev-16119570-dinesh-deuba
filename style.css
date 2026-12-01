@@ -448,3 +448,16 @@ footer p {
     margin-bottom: 20px;
 }
 
+.support-picture {
+    padding: 0;
+    overflow: hidden;
+}
+
+.support-picture .photo {
+    height: 340px;
+}
+
+.support-picture p {
+    padding: 16px;
+}
+
