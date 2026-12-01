@@ -399,3 +399,25 @@ footer p {
     }
 }
 
+/* Photographic design */
+.hero {
+    background: linear-gradient(
+        rgba(12,43,31,.72),
+        rgba(12,43,31,.72)
+    ), url("https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1800&q=85") center/cover;
+
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero h1, .hero p {
+    color: white;
+}
+
+.hero .btn-outline {
+    color: white;
+    border-color: white;
+}
+
