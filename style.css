@@ -217,3 +217,27 @@ header {
     margin-left: 0;
 }
 
+.search-area {
+    max-width: 500px;
+    margin: 0 auto 35px;
+}
+
+.search-area label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.search-area input {
+    width: 100%;
+}
+
+.hidden {
+    display: none;
+}
+
+#noEvents {
+    text-align: center;
+    margin-top: 25px;
+}
+
