@@ -461,3 +461,24 @@ footer p {
     padding: 16px;
 }
 
+.form-layout {
+    display: flex;
+    max-width: 1050px;
+    margin: 30px auto;
+    gap: 30px;
+    align-items: stretch;
+}
+
+.form-photo {
+    width: 45%;
+    object-fit: cover;
+    border-radius: 15px;
+    background: #d7f1df;
+}
+
+.form-layout .form-box {
+    flex: 1;
+    margin: 0;
+    min-width: 0;
+}
+
