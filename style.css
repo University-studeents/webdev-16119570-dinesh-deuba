@@ -197,3 +197,23 @@ header {
     text-decoration: none;
 }
 
+.event-card {
+    padding: 0;
+    overflow: hidden;
+}
+
+.event-image {
+    background: #d7f1df;
+    font-size: 75px;
+    padding: 25px;
+    text-align: center;
+}
+
+.card-body {
+    padding: 22px;
+}
+
+.event-button {
+    margin-left: 0;
+}
+
