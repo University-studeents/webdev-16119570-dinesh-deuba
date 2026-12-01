@@ -482,3 +482,18 @@ footer p {
     min-width: 0;
 }
 
+@media (max-width: 768px) {
+    .form-layout {
+        flex-direction: column;
+    }
+
+    .form-photo {
+        width: 100%;
+        height: 220px;
+    }
+
+    .hero {
+        min-height: 460px;
+    }
+}
+
