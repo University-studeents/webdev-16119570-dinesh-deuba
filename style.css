@@ -496,4 +496,50 @@ footer p {
         min-height: 460px;
     }
 }
+#news {
+    background: #ffffff;
+}
 
+.news-card {
+    padding: 0;
+    overflow: hidden;
+}
+
+.news-category {
+    display: inline-block;
+    background: #d7f1df;
+    color: #176b50;
+    padding: 5px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.news-card h3 {
+    font-size: 21px;
+}
+
+.news-card p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.news-card a:hover {
+    text-decoration: underline;
+}
+
+
+
+@media (max-width: 768px) {
+
+    .news-card {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .news-card .photo {
+        height: 200px;
+    }
+
+}
